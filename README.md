@@ -195,32 +195,6 @@ Cursor                   44 mins             █░░░░░░░░░░�
 
 💻 Operating System: 
 Mac                      23 hrs 47 mins      █████████████████████████   100.00 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-⏱ AI Coding Time: 22 hrs 52 mins (96.15%)
-
-✍️ 18,559 lines written by AI, 199 lines written by hand (98.94% AI-written)
-
-🔤 484,384,824 Input Tokens, 1,185,068 Output Tokens
-
-💵 $2734.74 Estimated AI Cost This Week
-
-🧠 27 AI Sessions, 263 AI Prompts
-
-Opus                     20,171 lines        ███████████████████████░░   92.13 % 
-Fable                    913 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   04.17 % 
-Cursor                   809 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   03.70 % 
-Claude-Code              0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 98.94% of written lines came from AI
-📝 Concise Prompter — average 418 characters per prompt
-🔁 Iterative Prompter — average 10 prompts per session
-🚀 High AI Trust — 1.29% of changed lines were hand-edited
-```
 
 **I Mostly Code in TypeScript** 
 
