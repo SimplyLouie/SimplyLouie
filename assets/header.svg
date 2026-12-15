@@ -60,7 +60,7 @@
     <!-- output -->
     <text class="sans l1" x="46" y="200" font-size="68" font-weight="700" letter-spacing="-1.5" fill="#fafafa">Hey, I'm Louie</text>
     <text class="mono l2" x="48" y="246" font-size="21" fill="#a1a1aa">Senior IT Administrator <tspan fill="#52525b">/</tspan> Automation Developer</text>
-    <text class="mono l3" x="48" y="288" font-size="16" fill="#71717a"><tspan fill="#34d399">[+]</tspan> identity  <tspan fill="#34d399">[+]</tspan> automation  <tspan fill="#34d399">[+]</tspan> endpoint  <tspan fill="#34d399">[+]</tspan> cloud</text>
+    <text class="mono l3" x="48" y="288" font-size="16" fill="#71717a"><tspan fill="#34d399">[+]</tspan> identity<tspan dx="22" fill="#34d399">[+]</tspan> automation<tspan dx="22" fill="#34d399">[+]</tspan> endpoint<tspan dx="22" fill="#34d399">[+]</tspan> cloud</text>
 
     <g class="l4">
       <text x="48" y="340" class="mono" font-size="20" fill="#34d399" textLength="270" lengthAdjust="spacingAndGlyphs">louie@sysadmin ~ %</text>
