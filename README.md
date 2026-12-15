@@ -90,7 +90,11 @@ I help teams work **securely and efficiently** by improving IT operations, autom
 ## ⚡ Automation & Workflow Design
 
 <div align="center">
-  <img src="./image_mockup.png" alt="n8n Workflow Design" width="800">
+  <a href="https://louie.mendezdev.online/canvas">
+    <img src="./n8n_canvas.png" alt="Employee offboarding workflow on an n8n canvas: an Okta event closes access, cleans up Google Workspace, reclaims licenses and tells the team" width="800">
+  </a>
+  <br>
+  <sub>Employee offboarding, one of my open-source n8n workflows. <a href="https://louie.mendezdev.online/canvas">Explore it on the live canvas →</a></sub>
 </div>
 
 _I specialize in architecting complex, high-performance backends using **low-code** and **no-code** methodologies. I bridge the gap between traditional IT infrastructure and modern web applications through advanced automation._
