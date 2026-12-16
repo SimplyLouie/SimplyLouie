@@ -99,26 +99,34 @@ I help teams work **securely and efficiently** by improving IT operations, autom
 </h2>
 
 <div align="center">
-  <a href="https://louie.mendezdev.online/canvas#offboarding"><img src="./assets/canvas-offboarding.png" alt="Employee offboarding workflow on an n8n canvas: an Okta event closes access, cleans up Google Workspace, reclaims licenses and tells the team" width="100%"></a>
+  <a href="https://louie.mendezdev.online/canvas/offboarding"><img src="./assets/canvas-offboarding.png" alt="Employee offboarding workflow on an n8n canvas: an Okta event closes access, cleans up Google Workspace, reclaims licenses and tells the team" width="100%"></a>
   <br>
   <sub><b>Employee offboarding</b> · starts when Okta deactivates someone</sub>
   <br><br>
   <table>
     <tr>
       <td align="center" width="50%">
-        <a href="https://louie.mendezdev.online/canvas#uptime-monitor"><img src="./assets/canvas-uptime-monitor.png" alt="Website uptime monitor workflow on an n8n canvas: checks a site every five minutes and alerts Slack when it is down" width="100%"></a>
+        <a href="https://louie.mendezdev.online/canvas/uptime-monitor"><img src="./assets/canvas-uptime-monitor.png" alt="Website uptime monitor workflow on an n8n canvas: checks a site every five minutes and alerts Slack when it is down" width="100%"></a>
         <br>
         <sub><b>Website uptime monitor</b> · alerts Slack when a site goes down</sub>
       </td>
       <td align="center" width="50%">
-        <a href="https://louie.mendezdev.online/canvas#ai-news-digest"><img src="./assets/canvas-ai-news-digest.png" alt="Daily AI news digest workflow on an n8n canvas: reads RSS feeds each morning and sends the new posts to Slack as one message" width="100%"></a>
+        <a href="https://louie.mendezdev.online/canvas/ai-news-digest"><img src="./assets/canvas-ai-news-digest.png" alt="Daily AI news digest workflow on an n8n canvas: reads RSS feeds each morning and sends the new posts to Slack as one message" width="100%"></a>
         <br>
         <sub><b>Daily AI news digest</b> · one Slack message each morning</sub>
       </td>
     </tr>
   </table>
-  <sub>Free to copy and reuse. <a href="https://louie.mendezdev.online/canvas">Explore them on the live canvas →</a></sub>
 </div>
+
+I publish the n8n workflows I build as open source. Each one is a plain n8n export with setup steps and a live canvas, free to copy and reuse:
+
+- [Website uptime monitor](https://louie.mendezdev.online/canvas/uptime-monitor): checks a site every five minutes and alerts Slack when it stops answering.
+- [Daily AI news digest](https://louie.mendezdev.online/canvas/ai-news-digest): reads RSS feeds each morning and sends the new posts to Slack as one message.
+- [Mail merge from Google Sheets to Gmail](https://louie.mendezdev.online/canvas/gmail-mail-merge): sends one personal email per row of a sheet, from your own Gmail.
+- [Employee offboarding](https://louie.mendezdev.online/canvas/offboarding): starts when Okta deactivates someone, cleans up Google Workspace and reclaims paid seats.
+
+[See all of them on the live canvas →](https://louie.mendezdev.online/canvas)
 
 _I specialize in architecting complex, high-performance backends using **low-code** and **no-code** methodologies. I bridge the gap between traditional IT infrastructure and modern web applications through advanced automation._
 
