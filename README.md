@@ -126,7 +126,7 @@ I publish the n8n workflows I build as open source. Each one is a plain n8n expo
 - [Mail merge from Google Sheets to Gmail](https://louie.mendezdev.online/canvas/gmail-mail-merge): sends one personal email per row of a sheet, from your own Gmail.
 - [Employee offboarding](https://louie.mendezdev.online/canvas/offboarding): starts when Okta deactivates someone, cleans up Google Workspace and reclaims paid seats.
 
-[See all of them on the live canvas →](https://louie.mendezdev.online/canvas)
+The workflow files are in [SimplyLouie/n8n-workflows](https://github.com/SimplyLouie/n8n-workflows) under the MIT license. [See all of them on the live canvas →](https://louie.mendezdev.online/canvas)
 
 _I specialize in architecting complex, high-performance backends using **low-code** and **no-code** methodologies. I bridge the gap between traditional IT infrastructure and modern web applications through advanced automation._
 
