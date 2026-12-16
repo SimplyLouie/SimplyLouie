@@ -121,6 +121,12 @@ I help teams work **securely and efficiently** by improving IT operations, autom
 
 I publish the n8n workflows I build as open source. Each one is a plain n8n export with setup steps and a live canvas, free to copy and reuse:
 
+- [Morning briefing](https://louie.mendezdev.online/canvas/morning-briefing): today's meetings, the weather and the emails that matter, in one message every morning.
+- [Meeting prep](https://louie.mendezdev.online/canvas/meeting-prep): who is coming, the agenda and your last email with them, a few minutes before each meeting.
+- [Inbox digest](https://louie.mendezdev.online/canvas/inbox-digest): sorts unread email with AI into needs a reply, for your information and can wait.
+- [Follow-up reminder](https://louie.mendezdev.online/canvas/follow-up-reminder): lists the emails you sent that nobody answered.
+- [Receipt and invoice collector](https://louie.mendezdev.online/canvas/receipt-collector): saves receipt attachments to Drive and logs them in a sheet.
+- [Weekly business snapshot](https://louie.mendezdev.online/canvas/weekly-business-snapshot): compares this week's numbers with last week's every Monday.
 - [Website uptime monitor](https://louie.mendezdev.online/canvas/uptime-monitor): checks a site every five minutes and alerts Slack when it stops answering.
 - [Daily AI news digest](https://louie.mendezdev.online/canvas/ai-news-digest): reads RSS feeds each morning and sends the new posts to Slack as one message.
 - [Mail merge from Google Sheets to Gmail](https://louie.mendezdev.online/canvas/gmail-mail-merge): sends one personal email per row of a sheet, from your own Gmail.
